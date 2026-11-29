@@ -2,6 +2,8 @@
 
 A word form can have different grammatical roles depending on the words before and after it. This word-level tagger uses both directions of a sentence to predict a Universal POS tag for each token in the PROIEL treebank.
 
+![Validation comparison by epoch](assets/validation-comparison.svg)
+
 ## Model and evaluation
 
 A 100-dimensional embedding feeds a two-layer bidirectional LSTM with 64 hidden units per direction. A linear head scores each token. The comparison inserts batch normalization between the recurrent outputs and the classifier. Training minimizes cross entropy. Padding is excluded from both the loss and the token-accuracy denominator.
