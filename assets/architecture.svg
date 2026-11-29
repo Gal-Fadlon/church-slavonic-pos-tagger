@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="374" viewBox="0 0 860 374" role="img" aria-labelledby="title desc"><title id="title">One contextual prediction per word</title><desc id="desc">A three-token excerpt from the development split, with both recurrent directions and the reference UPOS tags.</desc>
+<rect x="0" y="0" width="860" height="374" rx="0" fill="#fafaf6" stroke="none"/>
+<path d="M26,68 L834,68" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="26" y="45" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="650" fill="#172d35" text-anchor="start">One contextual prediction per word</text>
+<text x="28" y="110" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="650" fill="#172d35" text-anchor="start">Word form</text>
+<text x="28" y="130" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="start">100-D embedding</text>
+<text x="28" y="165" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="650" fill="#172d35" text-anchor="start">Forward LSTM</text>
+<text x="28" y="185" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="start">64 units per direction</text>
+<text x="28" y="221" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="650" fill="#172d35" text-anchor="start">Backward LSTM</text>
+<text x="28" y="241" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="start">two stacked layers</text>
+<text x="28" y="276" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="650" fill="#172d35" text-anchor="start">Token classifier</text>
+<text x="28" y="296" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="start">128 features → UPOS</text>
+<text x="28" y="334" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="650" fill="#172d35" text-anchor="start">Reference tag</text>
+<text x="28" y="354" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="start">aligned with the form</text>
+<polyline points="329.00,126.00 329.00,146.00" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="359.00,126.00 359.00,134.00 390.00,134.00 390.00,198.00 362.00,198.00 362.00,202.00" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="323.00,181.00 323.00,186.00 295.00,186.00 295.00,245.00 328.00,245.00 328.00,255.00" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M359,237 L359,256" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M343,295 L343,317" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="289" y="87" width="108" height="39" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="343.0" y="111.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">МЬШѢ</text>
+<rect x="302" y="146" width="82" height="35" rx="7" fill="#dceee6" stroke="none"/>
+<text x="343.0" y="168.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">h →</text>
+<rect x="302" y="202" width="82" height="35" rx="7" fill="#dceee6" stroke="none"/>
+<text x="343.0" y="224.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">← h</text>
+<rect x="285" y="256" width="116" height="39" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="343.0" y="280.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">Linear</text>
+<text x="343" y="341" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#28558a" text-anchor="middle">NOUN</text>
+<polyline points="385.00,163.00 490.00,163.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="490.00,163.00 482.00,159.00 482.00,167.00" fill="#08685f"/>
+<polyline points="492.00,220.00 387.00,220.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="387.00,220.00 395.00,224.00 395.00,216.00" fill="#08685f"/>
+<polyline points="520.00,126.00 520.00,146.00" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="550.00,126.00 550.00,134.00 581.00,134.00 581.00,198.00 553.00,198.00 553.00,202.00" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="514.00,181.00 514.00,186.00 486.00,186.00 486.00,245.00 519.00,245.00 519.00,255.00" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M550,237 L550,256" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M534,295 L534,317" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="480" y="87" width="108" height="39" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="534.0" y="111.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">НА</text>
+<rect x="493" y="146" width="82" height="35" rx="7" fill="#dceee6" stroke="none"/>
+<text x="534.0" y="168.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">h →</text>
+<rect x="493" y="202" width="82" height="35" rx="7" fill="#dceee6" stroke="none"/>
+<text x="534.0" y="224.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">← h</text>
+<rect x="476" y="256" width="116" height="39" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="534.0" y="280.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">Linear</text>
+<text x="534" y="341" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#28558a" text-anchor="middle">ADP</text>
+<polyline points="576.00,163.00 676.00,163.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="676.00,163.00 668.00,159.00 668.00,167.00" fill="#08685f"/>
+<polyline points="678.00,220.00 578.00,220.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="578.00,220.00 586.00,224.00 586.00,216.00" fill="#08685f"/>
+<polyline points="706.00,126.00 706.00,146.00" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="736.00,126.00 736.00,134.00 767.00,134.00 767.00,198.00 739.00,198.00 739.00,202.00" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<polyline points="700.00,181.00 700.00,186.00 672.00,186.00 672.00,245.00 705.00,245.00 705.00,255.00" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M736,237 L736,256" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M720,295 L720,317" fill="none" stroke="#c6d4d2" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="666" y="87" width="108" height="39" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="720.0" y="111.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">ВЬСѦ</text>
+<rect x="679" y="146" width="82" height="35" rx="7" fill="#dceee6" stroke="none"/>
+<text x="720.0" y="168.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">h →</text>
+<rect x="679" y="202" width="82" height="35" rx="7" fill="#dceee6" stroke="none"/>
+<text x="720.0" y="224.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">← h</text>
+<rect x="662" y="256" width="116" height="39" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="720.0" y="280.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">Linear</text>
+<text x="720" y="341" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#28558a" text-anchor="middle">DET</text>
+</svg>
